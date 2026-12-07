@@ -1,0 +1,8 @@
+Comparison,Result
+Reference dissolution probability and timing of new encounters,29/128 at P5=0.80 with new encounters only after recovery. Other combinations: 0/640.
+Assessment function,"Exponential 3/64, hyperbolic 26/64"
+Adolescent duration d,24 months: 1/32. 36 months: 5/32. 48 months: 9/32. 60 months: 14/32.
+Survival benefit after dissolution,Benefit persists: 15/64. Benefit proportional to paternal presence: 14/64.
+"Survival parameters (S0, Δ)","14/64 at (0.30, 0.50) and 15/64 at (0.40, 0.40)"
+Optimal monthly conception probabilities in the 29 joint optima,Adolescent pJ: 0.0097–0.1418. Adult pA: 0.1362–0.8872.
+Fitness gain in the 29 joint optima,W at least 0.1% above the best constrained alternative in 17/29.

@@ -1,0 +1,4 @@
+axis,shape,lo,hi,enter,checked_lo,lo_joint,checked_hi,hi_joint
+r,hyper,0.115625,0.11601562500000001,True,0.114625,False,0.11701562500000001,True
+r,hyper,0.512109375,0.5125,False,0.511109375,True,0.5135,False
+delta,exp,0.585625,0.5857812499999999,True,0.584625,False,0.5867812499999999,True

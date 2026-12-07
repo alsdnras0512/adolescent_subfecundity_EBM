@@ -1,0 +1,180 @@
+[
+  {
+    "r": 1.0,
+    "shape": "exp",
+    "presence": 0,
+    "trait": "joint",
+    "intervals": [
+      [
+        0.83,
+        0.9
+      ]
+    ],
+    "positive_n": 8
+  },
+  {
+    "r": 1.0,
+    "shape": "exp",
+    "presence": 0,
+    "trait": "adult",
+    "intervals": [
+      [
+        0.83,
+        0.9
+      ]
+    ],
+    "positive_n": 8
+  },
+  {
+    "r": 1.0,
+    "shape": "exp",
+    "presence": 1,
+    "trait": "joint",
+    "intervals": [],
+    "positive_n": 0
+  },
+  {
+    "r": 1.0,
+    "shape": "exp",
+    "presence": 1,
+    "trait": "adult",
+    "intervals": [],
+    "positive_n": 0
+  },
+  {
+    "r": 1.0,
+    "shape": "hyper",
+    "presence": 0,
+    "trait": "joint",
+    "intervals": [
+      [
+        0.56,
+        0.9
+      ]
+    ],
+    "positive_n": 35
+  },
+  {
+    "r": 1.0,
+    "shape": "hyper",
+    "presence": 0,
+    "trait": "adult",
+    "intervals": [
+      [
+        0.56,
+        0.9
+      ]
+    ],
+    "positive_n": 35
+  },
+  {
+    "r": 1.0,
+    "shape": "hyper",
+    "presence": 1,
+    "trait": "joint",
+    "intervals": [],
+    "positive_n": 0
+  },
+  {
+    "r": 1.0,
+    "shape": "hyper",
+    "presence": 1,
+    "trait": "adult",
+    "intervals": [],
+    "positive_n": 0
+  },
+  {
+    "r": 0.5,
+    "shape": "exp",
+    "presence": 0,
+    "trait": "joint",
+    "intervals": [
+      [
+        0.8,
+        0.9
+      ]
+    ],
+    "positive_n": 11
+  },
+  {
+    "r": 0.5,
+    "shape": "exp",
+    "presence": 0,
+    "trait": "adult",
+    "intervals": [
+      [
+        0.8,
+        0.9
+      ]
+    ],
+    "positive_n": 11
+  },
+  {
+    "r": 0.5,
+    "shape": "exp",
+    "presence": 1,
+    "trait": "joint",
+    "intervals": [],
+    "positive_n": 0
+  },
+  {
+    "r": 0.5,
+    "shape": "exp",
+    "presence": 1,
+    "trait": "adult",
+    "intervals": [],
+    "positive_n": 0
+  },
+  {
+    "r": 0.5,
+    "shape": "hyper",
+    "presence": 0,
+    "trait": "joint",
+    "intervals": [
+      [
+        0.6,
+        0.9
+      ]
+    ],
+    "positive_n": 31
+  },
+  {
+    "r": 0.5,
+    "shape": "hyper",
+    "presence": 0,
+    "trait": "adult",
+    "intervals": [
+      [
+        0.6,
+        0.9
+      ]
+    ],
+    "positive_n": 31
+  },
+  {
+    "r": 0.5,
+    "shape": "hyper",
+    "presence": 1,
+    "trait": "joint",
+    "intervals": [
+      [
+        0.66,
+        0.81
+      ]
+    ],
+    "positive_n": 16
+  },
+  {
+    "r": 0.5,
+    "shape": "hyper",
+    "presence": 1,
+    "trait": "adult",
+    "intervals": [
+      [
+        0.66,
+        0.81
+      ]
+    ],
+    "positive_n": 16
+  }
+]

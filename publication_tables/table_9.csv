@@ -1,0 +1,9 @@
+Specification,"Adult, r=1","Joint, r=1","Adult, r=0.25","Joint, r=0.25"
+k=5,4,2,13,0
+k=10,21,7,36,6
+k=20,56,29,51,18
+Fixed H and R,129,38,126,4
+H varies,87,8,126,6
+H and R vary,21,7,36,6
+Reference p=0.10,—,—,40,8
+Reference p=0.40,—,—,34,4

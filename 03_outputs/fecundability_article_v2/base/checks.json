@@ -1,0 +1,11 @@
+{
+  "original_cells": 192,
+  "original_max_W_error": 8.08242361927114e-14,
+  "max_calibration_residual": 5.0404125317982113e-14,
+  "independent_triangle_max_error": 3.277378368693462e-13,
+  "dense_cells": 960,
+  "dense_max_W_difference": 3.108624468950438e-14,
+  "dense_adult_disagreements": 0,
+  "dense_joint_disagreements": 0,
+  "max_simulation_abs_z": 1.5690175296294762
+}

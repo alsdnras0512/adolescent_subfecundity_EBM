@@ -1,0 +1,9 @@
+Optimal strategy,r=1.00,r=0.75,r=0.50,r=0.25,r=0.10,"Total, r<1"
+Parameter combinations tested,192,192,192,192,192,768
+Lower adolescent fecundability (pJ<pA),170,176,184,184,173,717
+Positive and lower adolescent fecundability (0<pJ<pA),55,55,54,42,26,177
+Adult fecundability below the upper bound (pA<1),21,28,34,36,29,127
+"Of these, zero adolescent fecundability (pJ=0)",14,18,21,30,29,98
+Joint interior optimum (0<pJ<pA<1),7,10,13,6,0,29
+Joint optima with W at least 0.1% above the best constrained alternative,6,8,5,4,0,17
+Joint interior optima under the paternal-presence rule / combinations tested,0/96,4/96,7/96,3/96,0/96,14/384
